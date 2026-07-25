@@ -75,7 +75,7 @@ export default function App() {
         <p className={styles.footerText}>
           &copy; {new Date().getFullYear()} All rights reserved{' '}
           <a
-            href="https://www.instagram.com/xo_grifin_/"
+            href="https://www.instagram.com/grifin.vfx/"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.footerLink}
